@@ -1,0 +1,211 @@
+{
+  "meta": {
+    "title": "VRability — virtual rehabilitation and adaptation",
+    "description": "VRability is a social project in Sochi: virtual rehabilitation, creativity, and gentle activity in small groups."
+  },
+  "nav": {
+    "home": "Home",
+    "program": "Program",
+    "apply": "Apply",
+    "partners": "Partners",
+    "support": "Support",
+    "news": "News",
+    "contacts": "Contacts",
+    "safety": "Safety & Comfort",
+    "legal": "Legal"
+  },
+  "cta": {
+    "primary": "Apply to participate",
+    "secondary": "Become a partner",
+    "tertiary": "Support the project",
+    "donate": "Support (choose amount)",
+    "support": "Support",
+    "learnMore": "Learn more"
+  },
+  "hero": {
+    "title": "VRability — virtual rehabilitation and adaptation through VR scenes, creativity, and gentle activity",
+    "subtitle": "10 VR sessions of 2 hours in small groups (3 people). Free for participants aged 18–45 in Sochi.",
+    "badge": "March 2026 — April 2026 · Sochi · Meta Quest 3",
+    "trust": "1st place among 15 projects in the project-grant school (Season 4), support of ₽50,000",
+    "partner": "Expert feedback partner: Dvizheniya Medical Center"
+  },
+  "about": {
+    "title": "What is VRability",
+    "points": [
+      {
+        "title": "Safe VR rehabilitation",
+        "text": "We immerse participants in gentle VR scenes without sharp stimuli, supporting emotional tone and engagement."
+      },
+      {
+        "title": "Creativity and adaptation",
+        "text": "Creative tasks and group interaction help restore a sense of connection and initiative."
+      },
+      {
+        "title": "Social impact",
+        "text": "We work with people with disabilities and with depression/social deprivation, reducing isolation."
+      }
+    ]
+  },
+  "program": {
+    "title": "How the program works",
+    "subtitle": "10 sessions of 2 hours · groups of 3 · 30 participants total",
+    "timelineTitle": "Structure of a 2-hour session",
+    "timeline": [
+      "Gentle onboarding and VR adaptation",
+      "VR scenes: calm routes and creative tasks",
+      "Break and recovery",
+      "Group discussion, reflection, and notes"
+    ],
+    "sessionsTitle": "10 sessions",
+    "sessionsText": "Each meeting gradually strengthens engagement and confidence—from comfortable entry to sustainable habits for emotional balance.",
+    "formatTitle": "Format",
+    "formatItems": [
+      "Duration: 2 hours",
+      "Group: 3 people",
+      "Equipment: Meta Quest 3",
+      "Facilitators: moderator + curator"
+    ]
+  },
+  "audience": {
+    "title": "Who it is for and who should not join",
+    "cards": [
+      {
+        "title": "Suitable",
+        "text": "People with disabilities and people with depression or social deprivation, ages 18–45, living or staying in Sochi."
+      },
+      {
+        "title": "Not suitable",
+        "text": "Epilepsy is a contraindication. Please consider individual medical recommendations."
+      },
+      {
+        "title": "Participation",
+        "text": "Participation is free, seats are limited. An application and eligibility confirmation are required."
+      }
+    ]
+  },
+  "safety": {
+    "title": "Safety & Comfort",
+    "short": "A safe environment, no sharp stimuli, and respect for each participant's wellbeing.",
+    "cta": "Learn about safety",
+    "fullTitle": "Safety & Comfort",
+    "fullIntro": "We care about participants' wellbeing and design sessions to be as comfortable as possible.",
+    "rules": [
+      "Epilepsy is a contraindication for VRability.",
+      "If you experience seizures, twitching, fainting, or severe dizziness, stop immediately and consult a doctor.",
+      "We use calm scenes without flashes or sharp visual effects.",
+      "Each participant can stop the session at any moment without explanation.",
+      "Before starting, we explain how to use VR and what to do in case of discomfort."
+    ]
+  },
+  "impact": {
+    "title": "How we measure impact",
+    "text": "SMART goal: at least 80% of participants show improved emotional tone and reduced subjective loneliness (surveys + short interviews)."
+  },
+  "support": {
+    "title": "Support the project",
+    "subtitle": "Your support helps provide VR headsets, a comfortable venue, and the program team.",
+    "goal": "Goal: ₽1,000,000",
+    "spent": "Where the funds go",
+    "spentItems": [
+      "Rent and preparation of a safe venue",
+      "VR equipment and hygiene materials",
+      "Work of facilitators and specialists",
+      "Development and maintenance of VR scenes"
+    ],
+    "faqTitle": "Support FAQ",
+    "faq": [
+      {
+        "question": "Can I support in another way?",
+        "answer": "Yes, we welcome partnerships, volunteering, equipment, or expert contributions."
+      },
+      {
+        "question": "How is the donation total updated?",
+        "answer": "We update the numbers manually as support arrives."
+      },
+      {
+        "question": "Is there reporting?",
+        "answer": "Yes, we will publish outcomes and key metrics after the program ends."
+      }
+    ],
+    "donateFallback": {
+      "title": "Payment link coming soon",
+      "text": "You can support via partnership, volunteering, or equipment. Message us on Telegram."
+    }
+  },
+  "news": {
+    "title": "News",
+    "subtitle": "Project updates and preparation insights.",
+    "readMore": "Read"
+  },
+  "contacts": {
+    "title": "Contacts",
+    "subtitle": "Reach out with questions, support offers, or partnership ideas.",
+    "telegram": "Message on Telegram",
+    "addressLabel": "Venue address",
+    "addressPlaceholder": "Address to be confirmed",
+    "formTitle": "Contact form"
+  },
+  "forms": {
+    "applyTitle": "Application",
+    "applySubtitle": "Fill in the form and we will contact you to confirm.",
+    "partnersTitle": "Partner with us",
+    "partnersSubtitle": "Tell us how you want to support VRability.",
+    "step": "Step",
+    "next": "Next",
+    "back": "Back",
+    "submit": "Submit",
+    "sending": "Sending…",
+    "success": "Thank you! We received your application and will be in touch.",
+    "error": "Submission failed. Please try again or contact us on Telegram.",
+    "cooldown": "To prevent duplicates, you can submit again in a few seconds.",
+    "labels": {
+      "name": "Full name",
+      "age": "Age",
+      "sochi": "I am in Sochi",
+      "telegram": "Telegram username",
+      "phone": "Phone (optional)",
+      "email": "Email (optional)",
+      "category": "Participation category",
+      "categoryOptions": {
+        "mobility": "Mobility limitation",
+        "depression": "Depression",
+        "other": "Other"
+      },
+      "details": "About you, expectations, important info",
+      "org": "Organization",
+      "supportFormat": "Support format",
+      "supportOptions": {
+        "recruitment": "Participant recruitment",
+        "expertise": "Expertise",
+        "venue": "Venue",
+        "info": "Information support",
+        "finance": "Funding",
+        "equipment": "Equipment"
+      },
+      "message": "Message",
+      "consent": "Consent to personal data processing",
+      "sensitive": "Consent to possible sensitive data",
+      "photoVideo": "Photo/video consent",
+      "photoYes": "Yes, I consent",
+      "photoNo": "No, I do not consent"
+    }
+  },
+  "legal": {
+    "privacy": {
+      "title": "Privacy policy",
+      "intro": "We process personal data only to contact you and organize participation in VRability."
+    },
+    "consent": {
+      "title": "Consents",
+      "intro": "Before submitting forms, participants confirm consent to data processing, including possible sensitive data, and choose photo/video consent."
+    },
+    "disclaimer": {
+      "title": "Disclaimer",
+      "intro": "VRability is not a medical service and does not replace treatment. Please consult a doctor if unsure."
+    }
+  },
+  "footer": {
+    "mission": "VRability is a social project that restores connection through virtual rehabilitation and creativity.",
+    "rights": "All rights reserved"
+  }
+}
